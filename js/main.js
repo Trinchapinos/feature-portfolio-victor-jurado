@@ -3,6 +3,7 @@ import menu from "./utils/menu.js";
 import lightMode from "./utils/darkMode.js";
 import skillsList from "./utils/skillsList.js";
 import cheatsheetsList from "./utils/cheatsheetsList.js";
+import resourcesGenerator from "./utils/resourcesGenerator.js";
 
 const headerElement = document.querySelector("#header");
 const footerElement = document.querySelector("#footer");
@@ -14,3 +15,4 @@ menu();
 lightMode();
 skillsList();
 cheatsheetsList();
+resourcesGenerator();

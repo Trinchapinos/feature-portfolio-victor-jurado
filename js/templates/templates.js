@@ -5,8 +5,8 @@ export const header = `
           <ul class="nav-list">
             <li><a href="about.html">Sobre mí</a></li>
             <li><a href="index.html#skills">Habilidades</a></li>
-            <li><a href="#">Fichas de referencia rápida</a></li>
-            <li><a href="#">Recursos</a></li>
+            <li><a href="index.html#cheatsheet">Fichas de referencia rápida</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
             <li><a href="contacto.html">Contacto</a></li>
           </ul>
         </nav>

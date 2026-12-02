@@ -502,6 +502,342 @@ main {
   outline: none;
   color: var(--color-back2);
 }
+/* ================== CHEATSHEETS (INDEX) =====================*/
+
+.cheatsheet {
+  margin-top: var(--spacing-2xl);
+}
+
+.cheatsheet h2 {
+  font-size: var(--fs-4xl);
+  font-weight: var(--font-medium);
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-md);
+}
+
+#cheatsheetDiv {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+#cheatsheetDiv a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-lg) var(--spacing-md);
+  background-color: var(--color-back2);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  text-align: center;
+  transition:
+    transform var(--transition-base),
+    box-shadow var(--transition-base);
+}
+
+#cheatsheetDiv a:hover,
+#cheatsheetDiv a:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0px 4px 0px rgba(214, 154, 89, 0.35);
+  outline: none;
+}
+
+#cheatsheetDiv img {
+  width: 56px;
+  height: 56px;
+}
+
+#cheatsheetDiv h3,
+#cheatsheetDiv p {
+  font-size: var(--fs-xl);
+  font-weight: var(--font-medium);
+  color: var(--color-primary);
+}
+
+/* ================== CHEATSHEETS (PÁGINAS) =====================*/
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Navegación sticky */
+
+.cheatsheet-nav {
+  position: sticky;
+  top: var(--header-height);
+  z-index: 900;
+  margin-top: var(--header-height);
+  background-color: var(--color-back2);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: 0 4px 10px var(--color-shadow);
+}
+
+.cheatsheet-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--spacing-xs);
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--spacing-xs) var(--spacing-md);
+}
+
+.cheatsheet-nav a {
+  display: inline-block;
+  padding: 4px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  font-size: var(--fs-sm);
+  font-weight: var(--font-medium);
+  color: var(--color-text);
+  white-space: nowrap;
+  transition:
+    color var(--transition-base),
+    background-color var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.cheatsheet-nav a:hover,
+.cheatsheet-nav a:focus-visible {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-back2);
+  outline: none;
+}
+
+/* Cabecera de la página */
+
+.cheatsheet-hero {
+  margin-bottom: var(--spacing-xl);
+}
+
+.cheatsheet-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  margin-bottom: var(--spacing-sm);
+  border: 1px solid var(--color-primary);
+  border-radius: 999px;
+  font-size: var(--fs-sm);
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+}
+
+.cheatsheet-hero h1 {
+  font-size: var(--fs-5xl);
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.cheatsheet-hero p {
+  font-size: var(--fs-lg);
+  font-weight: var(--font-medium);
+  color: var(--color-text2);
+}
+
+/* Bloques de contenido */
+
+.cheatsheet-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+.cheatsheet-block {
+  background-color: var(--color-back2);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-lg);
+  scroll-margin-top: calc(var(--header-height) + 70px);
+}
+
+.cheatsheet-block h2 {
+  font-size: var(--fs-3xl);
+  font-weight: var(--font-medium);
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.cheatsheet-mini {
+  font-size: var(--fs-lg);
+  font-weight: var(--font-medium);
+  color: var(--color-text2);
+  margin-bottom: var(--spacing-md);
+}
+
+/* Código */
+
+.cheatsheet-block pre {
+  background-color: var(--color-back);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+  overflow-x: auto;
+}
+
+.cheatsheet-block code {
+  font-family: "Courier New", Consolas, monospace;
+  font-size: var(--fs-sm);
+  color: var(--color-text);
+}
+
+.cheatsheet-block pre code {
+  display: block;
+  line-height: 1.6;
+  white-space: pre;
+}
+
+.cheatsheet-tips code {
+  padding: 2px 6px;
+  background-color: var(--color-back);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  color: var(--color-primary);
+}
+
+/* Consejos */
+
+.cheatsheet-tips {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  list-style: disc;
+  margin-left: var(--spacing-md);
+}
+
+.cheatsheet-tips li {
+  font-size: var(--fs-lg);
+  font-weight: var(--font-medium);
+  color: var(--color-text2);
+}
+
+.cheatsheet-tips li::marker {
+  color: var(--color-primary);
+}
+
+/* Responsive cheatsheets */
+
+@media (max-width: 768px) {
+  .cheatsheet-nav {
+    display: none;
+  }
+
+  .cheatsheet-hero {
+    margin-top: var(--header-height);
+  }
+
+  .cheatsheet-hero h1 {
+    font-size: var(--fs-3xl);
+  }
+
+  .cheatsheet-block {
+    padding: var(--spacing-md);
+    scroll-margin-top: calc(var(--header-height) + 16px);
+  }
+
+  .cheatsheet-block h2 {
+    font-size: var(--fs-2xl);
+  }
+}
+
+/* ============ RESOURCES ============== */
+
+.resources {
+  margin-top: var(--header-height);
+}
+
+.resources h1 {
+  font-size: var(--fs-4xl);
+  font-weight: var(--font-medium);
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.resources-intro {
+  font-size: var(--fs-lg);
+  font-weight: var(--font-medium);
+  color: var(--color-text2);
+  margin-bottom: var(--spacing-lg);
+}
+
+/* Tabs */
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-lg);
+}
+
+.tab-button {
+  padding: var(--spacing-xs) var(--spacing-sm);
+  background-color: transparent;
+  color: var(--color-text);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  font-size: var(--fs-base);
+  font-weight: var(--font-medium);
+  cursor: pointer;
+  transition:
+    color var(--transition-base),
+    transform var(--transition-base),
+    box-shadow var(--transition-base),
+    background-color var(--transition-base);
+}
+
+.tab-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 0px rgba(214, 154, 89, 0.35);
+}
+
+.tab-button.active {
+  background-color: var(--color-primary);
+  color: #fff;
+}
+
+.tab-button:focus-visible {
+  outline: 1px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+/* Paneles y tarjetas */
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.resource-card {
+  display: block;
+  background-color: var(--color-back2);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  transition:
+    transform var(--transition-base),
+    box-shadow var(--transition-base);
+}
+
+.resource-card:hover,
+.resource-card:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0px 4px 0px rgba(214, 154, 89, 0.35);
+  outline: none;
+}
+
+.resource-card h3 {
+  font-size: var(--fs-xl);
+  font-weight: var(--font-medium);
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-xs);
+}
 
 /*     CAMBIO FOCUS HEADER Y FOOTER        */
 

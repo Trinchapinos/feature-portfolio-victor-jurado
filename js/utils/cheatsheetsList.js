@@ -2,6 +2,9 @@ import { cheatsheets } from "../data/cheatsheets.js";
 
 export default function cheatsheetsList() {
   const containerCheatsheet = document.querySelector("#cheatsheetDiv");
+  if (!containerCheatsheet) {
+    return;
+  }
   const cheatsheetsHTML = cheatsheets
     .map((elemento) => {
       return `
