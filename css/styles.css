@@ -62,9 +62,9 @@ body {
 }
 
 .logoheader {
-  font-size: var(--fs-xl);
-  font-weight: var(--font-black);
   color: var(--color-primary);
+  display: flex;
+  align-items: center;
 }
 
 .header-content {

@@ -1,6 +1,21 @@
 export const header = `
       <div class="header-content">
-        <a class="logoheader" href="index.html">VJ</a>
+        <a class="logoheader" href="index.html" aria-label="Ir al inicio">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="52" height="52" aria-hidden="true">
+    <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="3" />
+    <polygon points="32,8 46,15 32,22 18,15" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke-width="2.8">
+        <path d="M18 20 L32 27 L46 20" />
+        <path d="M18 25 L32 32 L46 25" />
+      </g>
+      <g stroke-width="4">
+        <path d="M20 39 L27 54 L34 39" />
+        <path d="M44 39 V49 A5 5 0 0 1 39 54" />
+      </g>
+    </g>
+  </svg>
+</a>
         <nav class="nav">
           <ul class="nav-list">
             <li><a href="about.html">Sobre mí</a></li>
