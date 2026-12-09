@@ -1,6 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap");
 
-/* ROOT */
+/* ============= ROOT ============= */
 
 :root {
   --color-back: #101820;
@@ -41,7 +41,7 @@
   --max-width: 1200px;
 }
 
-/* BODY */
+/* ================= BODY ================ */
 
 body {
   font-family: "Roboto", sans-serif;
@@ -49,7 +49,7 @@ body {
   background-color: var(--color-back3);
 }
 
-/* HEADER */
+/* =========== HEADER ==============*/
 
 .header {
   position: fixed;
@@ -92,6 +92,33 @@ body {
 .nav-list a:hover {
   color: var(--color-primary);
   transform: scale(1.1);
+}
+
+#weather-widget {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  column-gap: 0.25rem;
+}
+
+.weather-icon {
+  width: 32px;
+  height: auto;
+}
+
+.weather-city {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: var(--fs-sm);
+  font-weight: var(--font-medium);
+  color: var(--color-text);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.weather-temp {
+  font-size: var(--fs-sm);
+  font-weight: var(--font-medium);
 }
 
 /* MAIN */
@@ -555,13 +582,116 @@ main {
   color: var(--color-primary);
 }
 
+/* ================== PROYECTOS EN PROGRESO =====================*/
+
+.projects {
+  margin-top: var(--spacing-2xl);
+}
+
+.projects h2 {
+  font-size: var(--fs-4xl);
+  font-weight: var(--font-medium);
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-md);
+}
+
+#projects-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  background-color: var(--color-back2);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+}
+
+.project-card h3 {
+  font-size: var(--fs-xl);
+  font-weight: var(--font-medium);
+  color: var(--color-primary);
+}
+
+.project-card p {
+  font-size: var(--fs-lg);
+  font-weight: var(--font-medium);
+  color: var(--color-text2);
+}
+
+/* ============ Tags ============== */
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+  list-style: none;
+}
+
+.tag {
+  font-size: var(--fs-sm);
+  padding: 4px 10px;
+  border: 1px solid var(--color-primary);
+  border-radius: 999px;
+  background-color: var(--color-back3);
+  transition:
+    color var(--transition-base),
+    transform var(--transition-base),
+    box-shadow var(--transition-base),
+    background-color var(--transition-base);
+}
+
+.tag:hover {
+  background-color: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 0px rgba(214, 154, 89, 0.35);
+  color: var(--color-back2);
+}
+
+/* ============= Enlaces ====================== */
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  margin-top: auto;
+}
+
+.btn-project {
+  display: inline-block;
+  background-color: var(--color-back3);
+  padding: 5px 15px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-primary);
+  font-size: var(--fs-sm);
+  font-weight: var(--font-medium);
+  transition:
+    color var(--transition-base),
+    transform var(--transition-base),
+    box-shadow var(--transition-base),
+    background-color var(--transition-base);
+}
+
+.btn-project:hover,
+.btn-project:focus-visible {
+  background-color: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 0px rgba(214, 154, 89, 0.35);
+  outline: none;
+  color: var(--color-back2);
+}
+
 /* ================== CHEATSHEETS (PÁGINAS) =====================*/
 
 html {
   scroll-behavior: smooth;
 }
 
-/* Navegación sticky */
+/*========= Navegación sticky ===========*/
 
 .cheatsheet-nav {
   position: sticky;
@@ -606,7 +736,7 @@ html {
   outline: none;
 }
 
-/* Cabecera de la página */
+/* ============ Cabecera de la página ================*/
 
 .cheatsheet-hero {
   margin-bottom: var(--spacing-xl);
@@ -636,7 +766,7 @@ html {
   color: var(--color-text2);
 }
 
-/* Bloques de contenido */
+/* ================ Bloques de contenido =================*/
 
 .cheatsheet-content {
   display: flex;
@@ -666,7 +796,7 @@ html {
   margin-bottom: var(--spacing-md);
 }
 
-/* Código */
+/* ============= Código ====================*/
 
 .cheatsheet-block pre {
   background-color: var(--color-back);
@@ -697,7 +827,7 @@ html {
   color: var(--color-primary);
 }
 
-/* Consejos */
+/* ==========  Consejos ========= */
 
 .cheatsheet-tips {
   display: flex;
@@ -717,7 +847,7 @@ html {
   color: var(--color-primary);
 }
 
-/* Responsive cheatsheets */
+/* =========== RESPONSIVE CHEATSHEETS  ===================*/
 
 @media (max-width: 768px) {
   .cheatsheet-nav {
@@ -762,7 +892,7 @@ html {
   margin-bottom: var(--spacing-lg);
 }
 
-/* Tabs */
+/* =============== Tabs ============ */
 
 .tabs {
   display: flex;
@@ -802,7 +932,7 @@ html {
   outline-offset: 4px;
 }
 
-/* Paneles y tarjetas */
+/* ============== Paneles y tarjetas ==================*/
 
 .tab-panel {
   display: none;
@@ -839,7 +969,7 @@ html {
   margin-bottom: var(--spacing-xs);
 }
 
-/*     CAMBIO FOCUS HEADER Y FOOTER        */
+/*  ==============   CAMBIO FOCUS HEADER Y FOOTER    ==================    */
 
 header a:focus,
 footer a:focus {
@@ -854,7 +984,7 @@ footer a:focus-visible {
   border-radius: 2px;
 }
 
-/* FOOTER */
+/* ============= FOOTER =================*/
 
 .footer {
   background-color: var(--color-back);
@@ -917,7 +1047,7 @@ footer a:focus-visible {
   }
 }
 
-/* HAMBURGUESA */
+/* ================ HAMBURGUESA =================== */
 
 .hamburger {
   display: none;
@@ -935,14 +1065,29 @@ footer a:focus-visible {
   height: 3px;
   background-color: var(--color-primary);
   border-radius: 2px;
-  transition: background-color var(--transition-base);
+  transition:
+    background-color var(--transition-base),
+    transform var(--transition-base),
+    opacity var(--transition-base);
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
 }
 
 .hamburger:hover span {
   background-color: var(--color-text);
 }
 
-/* MODO CLARO */
+/* ============== MODO CLARO ================*/
 * {
   transition:
     background-color 0.4s ease,
@@ -965,7 +1110,7 @@ footer a:focus-visible {
   --color-shadow: rgba(31, 45, 38, 0.18);
 }
 
-/* Botón del tema */
+/* =============== Botón del tema ================== */
 
 .btnLightMode {
   display: grid;
@@ -1006,7 +1151,7 @@ footer a:focus-visible {
   transform: rotate(90deg) scale(0.5);
 }
 
-/*  Responsive */
+/* ================== Responsive ==================== */
 
 @media (max-width: 768px) {
   .header-content {
@@ -1065,7 +1210,11 @@ footer a:focus-visible {
     padding: 0;
   }
 
-  /* Menú hamburguesa activo */
+  #weather-widget {
+    margin-left: auto;
+  }
+
+  /* ================ Menú hamburguesa activo =================*/
 
   .nav-list {
     background-color: var(--color-back2);

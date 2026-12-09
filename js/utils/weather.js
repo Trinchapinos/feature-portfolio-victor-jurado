@@ -20,7 +20,7 @@ export default async function getWeather() {
 
       const icon = data.current.condition.icon;
       const ciudad = data.location.name;
-      const temperatura = data.current.temp_c;
+      const temperatura = Math.round(data.current.temp_c);
       cajaWidget.innerHTML = `
     <img class="weather-icon" src="https:${icon}" alt="Icono que muestra el tiempo que hace actualmente en la ubicación señalada">
     <span class="weather-temp">${temperatura}°C</span>
